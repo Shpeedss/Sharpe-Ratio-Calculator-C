@@ -1,0 +1,33 @@
+int main(int argc, char *argv[]) {
+	
+	//double ile değişkenleri atama
+	double getiri, risksiz_faiz, risk, sharpe_orani;
+	
+	//Yatırım değerlerini alma
+    printf("Yatirim getirisi (%%): ");
+    scanf("%lf", &getiri);
+
+    printf("Risksiz faiz orani (%%): ");
+    scanf("%lf", &risksiz_faiz);
+
+    printf("Portfoyun standart sapmasi (risk) (%%): ");
+    scanf("%lf", &risk);
+
+    // Sharpe oranı hesaplama
+    sharpe_orani = (getiri - risksiz_faiz) / risk;
+
+    printf("\nSharpe Orani: %.2f\n", sharpe_orani);
+
+    // Çıkan sonuca göre yatırımın riske göre tavsiyesi
+    if (sharpe_orani < 1)
+        printf("Bu deger dusuk, yatirimin riskine gore getirisi yeterli degil.\n");
+    else if (sharpe_orani < 2)
+        printf("Bu deger iyi, risk basina makul getiri sağlıyor.\n");
+    else if (sharpe_orani < 3)
+        printf("Bu deger cok iyi, risk-getiri dengesi guclu.\n");
+    else
+        printf("Bu deger mukemmel, risk yonetimi son derece basarili.\n");
+        
+        
+	return 0;
+}
