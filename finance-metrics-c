@@ -22,7 +22,7 @@ int main(int argc, char *argv[]) {
     if (sharpe_orani < 1)
         printf("Bu deger dusuk, yatirimin riskine gore getirisi yeterli degil.\n");
     else if (sharpe_orani < 2)
-        printf("Bu deger iyi, risk basina makul getiri sağlıyor.\n");
+        printf("Bu deger iyi, risk basina makul getiri sagliyor.\n");
     else if (sharpe_orani < 3)
         printf("Bu deger cok iyi, risk-getiri dengesi guclu.\n");
     else
